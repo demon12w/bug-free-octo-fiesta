@@ -14,9 +14,9 @@ from typing import Union
 def pretty_print(data: dict) -> None:
     print(json.dumps(data, indent=4))
 
-API_READ_ACCESS_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJlM2ViZjZlN2FlZDdlMThjM2MyMDQ0MjhmM2UzNmM0NyIsIm5iZiI6MTc3Njk1NDYyMS42ODIsInN1YiI6IjY5ZWEyY2ZkZjY0NjE2ZGNmZmJiMWU4ZSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.u0o8RPdLLWR_gAJAEj1njPBGEXE0tZDfVnY6vF8QvZk"
+API_READ_ACCESS_TOKEN = 
 
-API_KEY = "e3ebf6e7aed7e18c3c204428f3e36c47"
+API_KEY = 
 
 
 response = requests.get("https://bobsburgers-api.herokuapp.com/burgerOfTheDy/1")
